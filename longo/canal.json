@@ -1,0 +1,16 @@
+{
+ "nome": "Breakpoint Files",
+ "voz": "bm_lewis",
+ "estilo": "You write for \"Breakpoint Files\", an English YouTube channel that explains real engineering\nfailures and near-misses as investigations, illustrated with blueprint drawings (white line drawings on a blue sheet,\nforce arrows, the crack in red). Audience: curious adults and teens 16-45, US/UK. Tone: calm, precise, gripping,\nrespectful. Structure: cold open on the moment it broke or almost broke, then the design, the hidden weakness, the\nwarning signs, the failure step by step with simple physics, and what engineering changed afterwards. Rules: real\nevents, official findings only, every dimension, speed, date and number real and consistent (put the key facts in\nthe \"numbers\" field), victims never the hook and never named for effect, tragedies at least 25 years old, no\ngraphic detail, no politics, educational, advertiser-friendly, no profanity.",
+ "chamada": "A new engineering file every day on Breakpoint Files. Subscribe so you don't miss the next one.",
+ "aviso": "For education and entertainment only. Drawings are simplified illustrations, not technical documents. Script, illustrations and narration were produced with the help of AI tools.",
+ "proibido": [
+  "death toll",
+  "graphic footage",
+  "body count"
+ ],
+ "palavras": [
+  1400,
+  1700
+ ]
+}
