@@ -1,6 +1,6 @@
 # Branding — Breakpoint Files
-- Nome: **Breakpoint Files**. Handle sugerido no YouTube: @BreakpointFiles (reservas: @BreakpointFilesHQ, @TheBreakpointFiles). TikTok: @breakpointfiles.
-  Disponibilidade dos @ não pôde ser conferida da nuvem; busca na web em 2026-12-01 não achou canal com esse nome.
+- Nome: **Breakpoint Files**. Canal no YouTube (criado em 2026-12-04): @BreakpointFilesHQ, ID UCwHvI-zApYQb5BJu6F3GQwg. TikTok: @breakpointfiles.
+  Repositório: github.com/victorarcoslab/breakpoint-studio (público).
 - Conceito: investigações de engenharia: uma estrutura real, a falha (ou quase falha) e a física por trás, desenhadas em planta técnica (nicho de desastres explicados que estourou em nov/2026).
 - perfil-oficial.png: 1000x1000, seguro para recorte circular. banner-youtube.png: 2560x1440, texto na área segura.
 - Paleta: fundo #123E8C, contorno #0B2C68, destaque #FFC83C, corpo #F0F6FF, enfeite #FF5454. Fontes e estilo: criador-de-videos/quadro/estilos.py.
