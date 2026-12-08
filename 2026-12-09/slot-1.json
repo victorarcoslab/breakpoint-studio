@@ -1,0 +1,58 @@
+{
+ "slot": 1,
+ "day": "2026-12-09",
+ "title": "The 1907 Bridge Collapse Caused by a 5,000-Ton Math Error",
+ "description": "In 1907, engineers building the world's longest cantilever bridge underestimated its dead weight by 35 percent. The calculation mistake caused key steel members to buckle, destroying the structure in seconds.\n\nFor education and entertainment only. Drawings are simplified illustrations, not technical documents. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #engineering #engineeringfails",
+ "tags": [
+  "quebec bridge",
+  "bridge collapse",
+  "engineering failure",
+  "structural engineering",
+  "1907 disaster",
+  "civil engineering",
+  "history",
+  "physics",
+  "breakpoint files",
+  "design flaws"
+ ],
+ "topic": "The Quebec Bridge Collapse of 1907",
+ "roteiro_title": "The Bridge That Crushed Itself",
+ "qa": {
+  "ok": true,
+  "duracao": 73.6,
+  "problemas": [],
+  "avisos": []
+ },
+ "tomadas": [
+  "folha",
+  "folha",
+  "folha",
+  "line",
+  "bars",
+  "folha",
+  "objeto",
+  "quote",
+  "objeto",
+  "news",
+  "folha",
+  "quote",
+  "objeto",
+  "quote"
+ ],
+ "narracao": [
+  "In 1907, the world's longest bridge collapsed during construction.",
+  "Engineers in Canada set out to bridge the massive Saint Lawrence River.",
+  "They designed an 1,800-foot steel truss, pushing engineering to unprecedented scales.",
+  "As construction progressed year after year, thousands of tons were added.",
+  "Designers estimated 14,000 tons of steel, but actual weight reached 19,000.",
+  "The structure's uncalculated dead weight exceeded safe limits by 35 percent.",
+  "Weeks before failure, lower support chords began visibly bending under load.",
+  "Inspectors recorded bent steel beams, but managers assumed they came pre-curved.",
+  "On August 29th, workers heard heavy rivets snapping along lower chords.",
+  "At 5:37 PM, the nineteen-thousand-ton south arm collapsed in fifteen seconds.",
+  "Underestimating the bridge's own weight caused key steel members to buckle.",
+  "Designers forgot that a bridge's own dead weight is a force.",
+  "After the tragedy, authorities mandated independent recalculations for every major project.",
+  "Today, no major bridge is built without double-checking every single weight calculation."
+ ]
+}
