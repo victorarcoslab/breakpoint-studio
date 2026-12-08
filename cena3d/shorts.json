@@ -1,0 +1,56 @@
+{
+ "ativo": true,
+ "canal": "Breakpoint Files",
+ "voz": "bm_lewis",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "14:20",
+  "18:20",
+  "22:20"
+ ],
+ "tipos": [
+  "blueprint",
+  "bars",
+  "objeto",
+  "news",
+  "line",
+  "map",
+  "quote"
+ ],
+ "objetos": [
+  "hourglass",
+  "alarm_clock",
+  "notebook",
+  "calculator"
+ ],
+ "estilo": "You write for \"Breakpoint Files\", an English YouTube channel that explains real engineering failures and near-misses as investigations. Audience: curious adults and teens 16-45, US/UK. Tone: calm, precise, gripping, respectful. Structure: cold open on the moment it broke or almost broke, then the design, the hidden weakness, the warning signs, the failure step by step with simple physics, and what engineering changed afterwards. Rules: real events, official findings only, every dimension, speed, date and number real and consistent (put the key facts in the \"numbers\" field), victims never the hook and never named for effect, tragedies at least 25 years old, no graphic detail, no politics, educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the moment ONE real structure or machine broke or almost broke, stated as a concrete fact with a number or a year, and its\n  shot is \"blueprint\" (with \"crack\": true), \"news\" or \"bars\" (never \"quote\").\n- No fictional character: the structure is the protagonist; engineers only by role. Use \"blueprint\" at least four times, each time showing a different step (the design, the force acting on it, the hidden weakness in the callouts, the crack), \"bars\" to compare numbers of the same unit (design load against real load, speed, height; fmt \"{:,}\" and the unit in the subtitle), \"line\" for something growing over time, \"news\" for the day it happened (invented newspaper name), \"map\" for where it is, \"objeto\" for time (alarm_clock for the exact time, hourglass for the warning time that was left, notebook for the lesson engineers wrote down).\n- Every figure on screen is said in the narration; round numbers and say \"about\" when rounding.",
+ "regra_conteudo": "- Real events at least 25 years old, official findings only; use only figures and dates you are sure of from the public record and leave out any detail you are not sure of. Victims are never the hook, no graphic detail, no blame on a named person. End with what engineering changed afterwards.",
+ "regra_titulo": "the structure and the hidden flaw as a curiosity gap, with one number or year",
+ "gancho_objeto": "hourglass",
+ "gancho_display": "",
+ "hashtags": "#shorts #engineering #engineeringfails",
+ "tags_reserva": [
+  "engineering",
+  "engineering failures",
+  "how it works"
+ ],
+ "tiktok_tags": "#engineering #engineeringfail #science #fyp",
+ "proibido": [
+  "death toll",
+  "graphic footage",
+  "body count"
+ ],
+ "aviso": "For education and entertainment only. Drawings are simplified illustrations, not technical documents. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a bridge that failed or nearly failed, and the force its designers did not count on",
+  "a building or tower with a hidden flaw found just in time, and the quiet fix",
+  "a dam or storage tank and the small warning sign that came first",
+  "an aircraft or rocket lesson from long ago: one part, one number, one change in the rules",
+  "a ship and the design decision that looked safe on paper",
+  "a walkway, crane or roof where a small change to the drawing doubled the load",
+  "a famous structure that should have failed and did not, and why the margin held"
+ ],
+ "sem_dinheiro": true,
+ "quadro_estilo": "blueprint"
+}
