@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "ZPy7mnOPpw4",
+   "title": "The 1907 Quebec Bridge Collapse: A 7-Million-Pound Mistake",
+   "topic": "Quebec Bridge Collapse of 1907",
+   "publish_at": "2026-12-09T14:20:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "pSDKXzPqQPg",
+   "title": "How a 1973 Design Flaw Nearly Toppled Boston's Skyscraper",
+   "topic": "John Hancock Tower Structural Retrofit",
+   "publish_at": "2026-12-09T18:20:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "U8EltXjIr_A",
+   "title": "Why a 1919 Storage Tank Failed Due to 13mm Steel Walls",
+   "topic": "The Great Molasses Flood of 1919",
+   "publish_at": "2026-12-09T22:20:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
