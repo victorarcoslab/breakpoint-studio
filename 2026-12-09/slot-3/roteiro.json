@@ -1,0 +1,278 @@
+{
+ "topic": "The Great Molasses Flood of 1919",
+ "title": "The Sticky Disaster: Boston's Hidden Tank Flaw",
+ "character": "Safety Engineer",
+ "retention_devices": "The peak is the rupture moment at beat 11. Re-hooks build tension by escalating from the initial design flaw to the final structural release.",
+ "beats": [
+  {
+   "say": "On January 15, 1919, a massive 27-meter wide tank suddenly ruptured.",
+   "emotion": "shock",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "The 1919 Tank Collapse",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [
+      {
+       "type": "pressure",
+       "from": "bottom"
+      }
+     ],
+     "crack": true,
+     "callouts": [],
+     "dims": "27 m diameter"
+    }
+   }
+  },
+  {
+   "say": "The tank held 8.7 million liters of thick, heavy molasses inside.",
+   "emotion": "tension",
+   "shot": {
+    "type": "bars",
+    "title": "TANK CAPACITY",
+    "subtitle": "8.7 million liters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Total",
+      "value": 8700000.0
+     },
+     {
+      "label": "Water",
+      "value": 4000000.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "Engineers designed the steel walls just 13 millimeters thick near base.",
+   "emotion": "concern",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Wall Design",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [],
+     "crack": false,
+     "callouts": [
+      "13mm steel",
+      "thin base"
+     ],
+     "dims": "13 mm"
+    }
+   }
+  },
+  {
+   "say": "That thickness was far too low for the immense liquid pressure.",
+   "emotion": "worry",
+   "shot": {
+    "type": "bars",
+    "title": "REQUIRED",
+    "subtitle": "Thickness in mm",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Actual",
+      "value": 13.0
+     },
+     {
+      "label": "Needed",
+      "value": 25.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Workers noticed leaks as sticky syrup seeped through the metal seams.",
+   "emotion": "dread",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Site Log",
+    "name": "Work Log",
+    "display": "Leaks found",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Seeping syrup",
+      "sub": "At the base seams"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They painted the steel brown to hide the visible, persistent leaks.",
+   "emotion": "disbelief",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Time of Failure",
+    "name": "12:40 PM",
+    "display": "12:40",
+    "fill": 0.7,
+    "callouts": [
+     {
+      "label": "Brown paint",
+      "sub": "Masked the cracks"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Internal pressure built up for months as the steel weakened slowly.",
+   "emotion": "anxiety",
+   "shot": {
+    "type": "line",
+    "title": "Pressure Stress",
+    "subtitle": "Increasing Load",
+    "fmt": "{:,}",
+    "points": [
+     10.0,
+     20.0,
+     45.0,
+     80.0,
+     120.0
+    ],
+    "x_labels": [
+     "Start",
+     "End"
+    ]
+   }
+  },
+  {
+   "say": "Cold temperatures made the molasses viscous and hard to flow properly.",
+   "emotion": "caution",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Boston Harbor Site",
+    "draw": {
+     "kind": "map",
+     "focus": "north america",
+     "highlight": [
+      "United States"
+     ],
+     "pins": [
+      "Boston"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Then, a warm front hit the city, raising the air temperature.",
+   "emotion": "alarm",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "Temperature Shift",
+    "name": "Warm Front",
+    "display": "Rising",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Thermal expansion",
+      "sub": "Increased stress"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The expansion put massive force on the thin, fatigued steel walls.",
+   "emotion": "fear",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Structural Stress",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [
+      {
+       "type": "heat",
+       "from": "top"
+      },
+      {
+       "type": "pressure",
+       "from": "bottom"
+      }
+     ],
+     "crack": true,
+     "callouts": [],
+     "dims": "27 m span"
+    }
+   }
+  },
+  {
+   "say": "At exactly 12:40, the metal wall finally snapped under the weight.",
+   "emotion": "terror",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "TANK WALL",
+      "FAILS IN",
+      "BOSTON"
+     ],
+     "circle": "FAILS",
+     "sub": "The steel structure collapsed abruptly at 12:40 PM."
+    }
+   }
+  },
+  {
+   "say": "8.7 million liters of syrup surged forward in a deadly wave.",
+   "emotion": "shock",
+   "shot": {
+    "type": "bars",
+    "title": "VOLUME RELEASED",
+    "subtitle": "Millions of Liters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Molasses",
+      "value": 8.7
+     },
+     {
+      "label": "Water",
+      "value": 2.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "Designers learned that thin walls cannot contain high-density liquid storage safely.",
+   "emotion": "reflection",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Walls must be",
+     "designed for",
+     "full load"
+    ],
+    "highlight": "designed"
+   }
+  },
+  {
+   "say": "We now use thick, reinforced steel to prevent such tragic failures.",
+   "emotion": "resolve",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Strength is in",
+     "the safety",
+     "margins"
+    ],
+    "highlight": "strength"
+   }
+  }
+ ],
+ "words": 154,
+ "angulo": "a dam or storage tank and the small warning sign that came first"
+}

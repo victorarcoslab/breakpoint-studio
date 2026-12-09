@@ -1,0 +1,60 @@
+{
+ "slot": 2,
+ "day": "2026-12-09",
+ "title": "How a 1973 Design Flaw Nearly Toppled Boston's Skyscraper",
+ "description": "In 1973, Boston's John Hancock Tower began shedding window panes while secretly facing a risk of total collapse. Engineers had to install emergency steel bracing and massive dampers to stabilize the flexible structure.\n\nFor education and entertainment only. Drawings are simplified illustrations, not technical documents. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #engineering #engineeringfails",
+ "tags": [
+  "engineering",
+  "architecture",
+  "skyscrapers",
+  "structural engineering",
+  "boston",
+  "john hancock tower",
+  "physics",
+  "building failures",
+  "plywood palace",
+  "history"
+ ],
+ "topic": "John Hancock Tower Structural Retrofit",
+ "roteiro_title": "The Plywood Palace: Boston's Hidden Sky Flaw",
+ "qa": {
+  "ok": true,
+  "duracao": 72.67,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [12.0, 36.0]"
+  ]
+ },
+ "tomadas": [
+  "news",
+  "folha",
+  "folha",
+  "folha",
+  "bars",
+  "folha",
+  "objeto",
+  "folha",
+  "line",
+  "bars",
+  "objeto",
+  "news",
+  "objeto",
+  "quote"
+ ],
+ "narracao": [
+  "In 1973, Boston's tallest skyscraper started shedding its windows.",
+  "But engineers soon discovered a terrifying secret hidden within the frame.",
+  "The 790-foot tower was a sleek parallelogram designed for aesthetic beauty.",
+  "However, models showed it was dangerously flexible along its narrow side.",
+  "In high winds, the structure could sway until the steel snapped.",
+  "Engineers had to reinforce the tower while it was still under construction.",
+  "They quietly installed 1,500 tons of steel bracing to stiffen the core.",
+  "Then, two 300-ton lead weights were added to the 58th floor.",
+  "These massive dampers slide on oil to counteract the force of wind.",
+  "Every one of the 10,344 glass panes was also replaced for $7 million.",
+  "Total repair costs pushed the final price tag to $175 million.",
+  "The empty tower sat covered in plywood, nicknamed the Plywood Palace.",
+  "It finally opened in 1976 after five years of secret safety fixes.",
+  "This proved that a building's survival depends on what stays hidden."
+ ]
+}

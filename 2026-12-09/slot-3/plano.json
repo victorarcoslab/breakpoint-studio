@@ -1,0 +1,322 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 68.021,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 6.99,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "The 1919 Tank Collapse",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [
+      {
+       "type": "pressure",
+       "from": "bottom"
+      }
+     ],
+     "crack": true,
+     "callouts": [],
+     "dims": "27 m diameter"
+    },
+    "frames": 168,
+    "seed": 167,
+    "tex": "tex/00.png"
+   }
+  },
+  {
+   "i": 1,
+   "start": 6.99,
+   "end": 12.275,
+   "spec": {
+    "type": "bars",
+    "title": "TANK CAPACITY",
+    "subtitle": "8.7 million liters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Total",
+      "value": 8700000.0
+     },
+     {
+      "label": "Water",
+      "value": 4000000.0
+     }
+    ],
+    "hero": 0,
+    "frames": 127,
+    "seed": 167
+   }
+  },
+  {
+   "i": 2,
+   "start": 12.275,
+   "end": 17.27,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Wall Design",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [],
+     "crack": false,
+     "callouts": [
+      "13mm steel",
+      "thin base"
+     ],
+     "dims": "13 mm"
+    },
+    "frames": 120,
+    "seed": 167,
+    "tex": "tex/02.png"
+   }
+  },
+  {
+   "i": 3,
+   "start": 17.27,
+   "end": 21.315,
+   "spec": {
+    "type": "bars",
+    "title": "REQUIRED",
+    "subtitle": "Thickness in mm",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Actual",
+      "value": 13.0
+     },
+     {
+      "label": "Needed",
+      "value": 25.0
+     }
+    ],
+    "hero": 1,
+    "frames": 97,
+    "seed": 167
+   }
+  },
+  {
+   "i": 4,
+   "start": 21.315,
+   "end": 25.552,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Site Log",
+    "name": "Work Log",
+    "display": "Leaks found",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Seeping syrup",
+      "sub": "At the base seams"
+     }
+    ],
+    "frames": 102,
+    "seed": 171
+   }
+  },
+  {
+   "i": 5,
+   "start": 25.552,
+   "end": 29.769,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Time of Failure",
+    "name": "12:40 PM",
+    "display": "12:40",
+    "fill": 0.7,
+    "callouts": [
+     {
+      "label": "Brown paint",
+      "sub": "Masked the cracks"
+     }
+    ],
+    "frames": 101,
+    "seed": 172
+   }
+  },
+  {
+   "i": 6,
+   "start": 29.769,
+   "end": 34.249,
+   "spec": {
+    "type": "line",
+    "title": "Pressure Stress",
+    "subtitle": "Increasing Load",
+    "fmt": "{:,}",
+    "points": [
+     10.0,
+     20.0,
+     45.0,
+     80.0,
+     120.0
+    ],
+    "x_labels": [
+     "Start",
+     "End"
+    ],
+    "frames": 108,
+    "seed": 167
+   }
+  },
+  {
+   "i": 7,
+   "start": 34.249,
+   "end": 38.896,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Boston Harbor Site",
+    "draw": {
+     "kind": "map",
+     "focus": "north america",
+     "highlight": [
+      "United States"
+     ],
+     "pins": [
+      "Boston"
+     ],
+     "arrows": []
+    },
+    "frames": 112,
+    "seed": 167,
+    "tex": "tex/07.png"
+   }
+  },
+  {
+   "i": 8,
+   "start": 38.896,
+   "end": 42.934,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "Temperature Shift",
+    "name": "Warm Front",
+    "display": "Rising",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Thermal expansion",
+      "sub": "Increased stress"
+     }
+    ],
+    "frames": 97,
+    "seed": 175
+   }
+  },
+  {
+   "i": 9,
+   "start": 42.934,
+   "end": 47.248,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Structural Stress",
+    "draw": {
+     "kind": "blueprint",
+     "object": "storage_tank",
+     "forces": [
+      {
+       "type": "heat",
+       "from": "top"
+      },
+      {
+       "type": "pressure",
+       "from": "bottom"
+      }
+     ],
+     "crack": true,
+     "callouts": [],
+     "dims": "27 m span"
+    },
+    "frames": 104,
+    "seed": 167,
+    "tex": "tex/09.png"
+   }
+  },
+  {
+   "i": 10,
+   "start": 47.248,
+   "end": 52.264,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "TANK WALL",
+      "FAILS IN",
+      "BOSTON"
+     ],
+     "circle": "FAILS",
+     "sub": "The steel structure collapsed abruptly at 12:40 PM."
+    },
+    "frames": 120,
+    "seed": 167
+   }
+  },
+  {
+   "i": 11,
+   "start": 52.264,
+   "end": 57.063,
+   "spec": {
+    "type": "bars",
+    "title": "VOLUME RELEASED",
+    "subtitle": "Millions of Liters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Molasses",
+      "value": 8.7
+     },
+     {
+      "label": "Water",
+      "value": 2.0
+     }
+    ],
+    "hero": 0,
+    "frames": 115,
+    "seed": 167
+   }
+  },
+  {
+   "i": 12,
+   "start": 57.063,
+   "end": 62.441,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Walls must be",
+     "designed for",
+     "full load"
+    ],
+    "highlight": "designed",
+    "frames": 129,
+    "seed": 167
+   }
+  },
+  {
+   "i": 13,
+   "start": 62.441,
+   "end": 68.021,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Strength is in",
+     "the safety",
+     "margins"
+    ],
+    "highlight": "strength",
+    "frames": 134,
+    "seed": 167
+   }
+  }
+ ]
+}

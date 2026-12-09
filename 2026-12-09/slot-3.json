@@ -1,0 +1,62 @@
+{
+ "slot": 3,
+ "day": "2026-12-09",
+ "title": "Why a 1919 Storage Tank Failed Due to 13mm Steel Walls",
+ "description": "In 1919, a massive storage tank in Boston ruptured because its steel walls were too thin for the liquid pressure. This engineering failure released millions of liters of molasses after a sudden temperature shift.\n\nFor education and entertainment only. Drawings are simplified illustrations, not technical documents. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #engineering #engineeringfails",
+ "tags": [
+  "engineering",
+  "failure",
+  "1919",
+  "molasses flood",
+  "structural engineering",
+  "fluid dynamics",
+  "history",
+  "material science",
+  "industrial accident",
+  "boston",
+  "physics",
+  "investigation"
+ ],
+ "topic": "The Great Molasses Flood of 1919",
+ "roteiro_title": "The Sticky Disaster: Boston's Hidden Tank Flaw",
+ "qa": {
+  "ok": true,
+  "duracao": 68.04,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [2.0, 25.0, 4000000.0]"
+  ]
+ },
+ "tomadas": [
+  "folha",
+  "bars",
+  "folha",
+  "bars",
+  "objeto",
+  "objeto",
+  "line",
+  "folha",
+  "objeto",
+  "folha",
+  "news",
+  "bars",
+  "quote",
+  "quote"
+ ],
+ "narracao": [
+  "On January 15, 1919, a massive 27-meter wide tank suddenly ruptured.",
+  "The tank held 8.7 million liters of thick, heavy molasses inside.",
+  "Engineers designed the steel walls just 13 millimeters thick near base.",
+  "That thickness was far too low for the immense liquid pressure.",
+  "Workers noticed leaks as sticky syrup seeped through the metal seams.",
+  "They painted the steel brown to hide the visible, persistent leaks.",
+  "Internal pressure built up for months as the steel weakened slowly.",
+  "Cold temperatures made the molasses viscous and hard to flow properly.",
+  "Then, a warm front hit the city, raising the air temperature.",
+  "The expansion put massive force on the thin, fatigued steel walls.",
+  "At exactly 12:40, the metal wall finally snapped under the weight.",
+  "8.7 million liters of syrup surged forward in a deadly wave.",
+  "Designers learned that thin walls cannot contain high-density liquid storage safely.",
+  "We now use thick, reinforced steel to prevent such tragic failures."
+ ]
+}

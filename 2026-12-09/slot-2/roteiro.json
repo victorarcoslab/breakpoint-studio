@@ -1,0 +1,290 @@
+{
+ "topic": "John Hancock Tower Structural Retrofit",
+ "title": "The Plywood Palace: Boston's Hidden Sky Flaw",
+ "character": "The John Hancock Tower",
+ "retention_devices": "The peak occurs at beat 5 when the calculated risk of collapse is revealed. Re-hooks appear at beat 7 with the secret reinforcement plan and beat 12 with the 'Plywood Palace' nickname.",
+ "beats": [
+  {
+   "say": "In 1973, Boston's tallest skyscraper started shedding its windows.",
+   "emotion": "shock",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GLASS FALLS",
+      "FROM THE",
+      "SKY"
+     ],
+     "circle": "FALLS",
+     "sub": "Windows from the John Hancock Tower rain down on pedestrians."
+    }
+   }
+  },
+  {
+   "say": "But engineers soon discovered a terrifying secret hidden within the frame.",
+   "emotion": "tension",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Tower Frame",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "load",
+       "from": "top"
+      }
+     ],
+     "crack": false,
+     "callouts": [
+      "Steel Skeleton",
+      "Inner Frame"
+     ],
+     "dims": ""
+    }
+   }
+  },
+  {
+   "say": "The 790-foot tower was a sleek parallelogram designed for aesthetic beauty.",
+   "emotion": "calm",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Location: Boston",
+    "draw": {
+     "kind": "map",
+     "focus": "north america",
+     "highlight": [
+      "United States"
+     ],
+     "pins": [
+      "Boston"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "However, models showed it was dangerously flexible along its narrow side.",
+   "emotion": "worry",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Wind Stress",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "wind",
+       "from": "right"
+      }
+     ],
+     "crack": true,
+     "callouts": [
+      "Narrow Axis",
+      "Structural Flex"
+     ],
+     "dims": "790 ft height"
+    }
+   }
+  },
+  {
+   "say": "In high winds, the structure could sway until the steel snapped.",
+   "emotion": "fear",
+   "shot": {
+    "type": "bars",
+    "title": "SWAY ANGLE",
+    "subtitle": "Max Sway in Inches",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Limit",
+      "value": 12.0
+     },
+     {
+      "label": "Model",
+      "value": 36.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Engineers had to reinforce the tower while it was still under construction.",
+   "emotion": "focus",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Retrofit Plan",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [],
+     "crack": false,
+     "callouts": [
+      "Internal Bracing"
+     ],
+     "dims": ""
+    }
+   }
+  },
+  {
+   "say": "They quietly installed 1,500 tons of steel bracing to stiffen the core.",
+   "emotion": "relief",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Internal Retrofit",
+    "name": "Engineer Log",
+    "display": "Install 1,500 tons of steel bracing.",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Status",
+      "sub": "Structural reinforcement"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then, two 300-ton lead weights were added to the 58th floor.",
+   "emotion": "curiosity",
+   "shot": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Tuned Mass Dampers",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "vibration",
+       "from": "right"
+      }
+     ],
+     "crack": false,
+     "callouts": [
+      "Lead Weights",
+      "58th Floor"
+     ],
+     "dims": ""
+    }
+   }
+  },
+  {
+   "say": "These massive dampers slide on oil to counteract the force of wind.",
+   "emotion": "amazement",
+   "shot": {
+    "type": "line",
+    "title": "Oscillation",
+    "subtitle": "Movement Suppression",
+    "fmt": "{}%",
+    "points": [
+     95.0,
+     60.0,
+     30.0,
+     10.0,
+     5.0
+    ],
+    "x_labels": [
+     "Start",
+     "Stabilized"
+    ]
+   }
+  },
+  {
+   "say": "Every one of the 10,344 glass panes was also replaced for $7 million.",
+   "emotion": "determined",
+   "shot": {
+    "type": "bars",
+    "title": "FACADE REPAIR",
+    "subtitle": "Total Panes Replaced",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Original",
+      "value": 10344.0
+     },
+     {
+      "label": "New",
+      "value": 10344.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Total repair costs pushed the final price tag to $175 million.",
+   "emotion": "serious",
+   "shot": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Project Cost",
+    "name": "Final Audit",
+    "display": "$175.0M",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Original Budget",
+      "sub": "$75 million"
+     },
+     {
+      "label": "Repair Costs",
+      "sub": "$100 million"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The empty tower sat covered in plywood, nicknamed the Plywood Palace.",
+   "emotion": "irony",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PLYWOOD",
+      "PALACE",
+      "STAYS EMPTY"
+     ],
+     "circle": "PLYWOOD",
+     "sub": "Public mocks the vacant skyscraper as boards cover the windows."
+    }
+   }
+  },
+  {
+   "say": "It finally opened in 1976 after five years of secret safety fixes.",
+   "emotion": "triumph",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Delayed Opening",
+    "name": "Public Entry",
+    "display": "19:76",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Year",
+      "sub": "Tower Opening"
+     }
+    ]
+   }
+  },
+  {
+   "say": "This proved that a building's survival depends on what stays hidden.",
+   "emotion": "respect",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "STRENGTH IS",
+     "OFTEN",
+     "INVISIBLE"
+    ],
+    "highlight": "INVISIBLE"
+   }
+  }
+ ],
+ "words": 158,
+ "angulo": "a building or tower with a hidden flaw found just in time, and the quiet fix"
+}

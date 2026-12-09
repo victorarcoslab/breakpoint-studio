@@ -1,0 +1,335 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 72.655,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.48,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GLASS FALLS",
+      "FROM THE",
+      "SKY"
+     ],
+     "circle": "FALLS",
+     "sub": "Windows from the John Hancock Tower rain down on pedestrians."
+    },
+    "frames": 132,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.48,
+   "end": 10.367,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Tower Frame",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "load",
+       "from": "top"
+      }
+     ],
+     "crack": false,
+     "callouts": [
+      "Steel Skeleton",
+      "Inner Frame"
+     ],
+     "dims": ""
+    },
+    "frames": 117,
+    "seed": 43,
+    "tex": "tex/01.png"
+   }
+  },
+  {
+   "i": 2,
+   "start": 10.367,
+   "end": 16.441,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Location: Boston",
+    "draw": {
+     "kind": "map",
+     "focus": "north america",
+     "highlight": [
+      "United States"
+     ],
+     "pins": [
+      "Boston"
+     ],
+     "arrows": []
+    },
+    "frames": 146,
+    "seed": 43,
+    "tex": "tex/02.png"
+   }
+  },
+  {
+   "i": 3,
+   "start": 16.441,
+   "end": 21.173,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Wind Stress",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "wind",
+       "from": "right"
+      }
+     ],
+     "crack": true,
+     "callouts": [
+      "Narrow Axis",
+      "Structural Flex"
+     ],
+     "dims": "790 ft height"
+    },
+    "frames": 114,
+    "seed": 43,
+    "tex": "tex/03.png"
+   }
+  },
+  {
+   "i": 4,
+   "start": 21.173,
+   "end": 25.007,
+   "spec": {
+    "type": "bars",
+    "title": "SWAY ANGLE",
+    "subtitle": "Max Sway in Inches",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Limit",
+      "value": 12.0
+     },
+     {
+      "label": "Model",
+      "value": 36.0
+     }
+    ],
+    "hero": 1,
+    "frames": 92,
+    "seed": 43
+   }
+  },
+  {
+   "i": 5,
+   "start": 25.007,
+   "end": 29.714,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Retrofit Plan",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [],
+     "crack": false,
+     "callouts": [
+      "Internal Bracing"
+     ],
+     "dims": ""
+    },
+    "frames": 113,
+    "seed": 43,
+    "tex": "tex/05.png"
+   }
+  },
+  {
+   "i": 6,
+   "start": 29.714,
+   "end": 35.784,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Internal Retrofit",
+    "name": "Engineer Log",
+    "display": "Install 1,500 tons of steel bracing.",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Status",
+      "sub": "Structural reinforcement"
+     }
+    ],
+    "frames": 146,
+    "seed": 49
+   }
+  },
+  {
+   "i": 7,
+   "start": 35.784,
+   "end": 40.304,
+   "spec": {
+    "type": "folha",
+    "kind": "blueprint",
+    "title": "Tuned Mass Dampers",
+    "draw": {
+     "kind": "blueprint",
+     "object": "skyscraper",
+     "forces": [
+      {
+       "type": "vibration",
+       "from": "right"
+      }
+     ],
+     "crack": false,
+     "callouts": [
+      "Lead Weights",
+      "58th Floor"
+     ],
+     "dims": ""
+    },
+    "frames": 108,
+    "seed": 43,
+    "tex": "tex/07.png"
+   }
+  },
+  {
+   "i": 8,
+   "start": 40.304,
+   "end": 44.977,
+   "spec": {
+    "type": "line",
+    "title": "Oscillation",
+    "subtitle": "Movement Suppression",
+    "fmt": "{}%",
+    "points": [
+     95.0,
+     60.0,
+     30.0,
+     10.0,
+     5.0
+    ],
+    "x_labels": [
+     "Start",
+     "Stabilized"
+    ],
+    "frames": 112,
+    "seed": 43
+   }
+  },
+  {
+   "i": 9,
+   "start": 44.977,
+   "end": 51.698,
+   "spec": {
+    "type": "bars",
+    "title": "FACADE REPAIR",
+    "subtitle": "Total Panes Replaced",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Original",
+      "value": 10344.0
+     },
+     {
+      "label": "New",
+      "value": 10344.0
+     }
+    ],
+    "hero": 1,
+    "frames": 161,
+    "seed": 43
+   }
+  },
+  {
+   "i": 10,
+   "start": 51.698,
+   "end": 57.483,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Project Cost",
+    "name": "Final Audit",
+    "display": "$175.0M",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Original Budget",
+      "sub": "$75 million"
+     },
+     {
+      "label": "Repair Costs",
+      "sub": "$100 million"
+     }
+    ],
+    "frames": 139,
+    "seed": 53
+   }
+  },
+  {
+   "i": 11,
+   "start": 57.483,
+   "end": 61.909,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PLYWOOD",
+      "PALACE",
+      "STAYS EMPTY"
+     ],
+     "circle": "PLYWOOD",
+     "sub": "Public mocks the vacant skyscraper as boards cover the windows."
+    },
+    "frames": 106,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 61.909,
+   "end": 67.478,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Delayed Opening",
+    "name": "Public Entry",
+    "display": "19:76",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Year",
+      "sub": "Tower Opening"
+     }
+    ],
+    "frames": 134,
+    "seed": 55
+   }
+  },
+  {
+   "i": 13,
+   "start": 67.478,
+   "end": 72.655,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "STRENGTH IS",
+     "OFTEN",
+     "INVISIBLE"
+    ],
+    "highlight": "INVISIBLE",
+    "frames": 124,
+    "seed": 43
+   }
+  }
+ ]
+}
