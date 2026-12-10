@@ -1,0 +1,37 @@
+{
+ "nome": "Breakpoint Files",
+ "nicho": "engineering failures and near-misses explained simply",
+ "formato": "one real, well-documented engineering failure or near-miss (bridge, building, plane, ship, dam, product): the hidden flaw, the moment it broke, and the lesson engineers learned. Respectful, no gore.",
+ "cenas": [
+  "building",
+  "danger",
+  "chart",
+  "number",
+  "timer",
+  "map",
+  "versus",
+  "clue",
+  "travel"
+ ],
+ "props": [
+  "bridge",
+  "gear",
+  "plane",
+  "ship",
+  "rocket",
+  "car",
+  "battery",
+  "shield",
+  "bulb",
+  "mountain"
+ ],
+ "categoria": 28,
+ "hashtags": [
+  "#engineering",
+  "#disaster",
+  "#breakpointfiles"
+ ],
+ "ideias": "Examples of the kind: Tacoma Narrows bridge, the Citicorp Center fix, the Hyatt walkway.",
+ "voz": "am_michael",
+ "evitar": []
+}
