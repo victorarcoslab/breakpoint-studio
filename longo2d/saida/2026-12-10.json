@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-10",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-10T00:19:57+00:00",
+ "title": "The Hidden Software Error That Sank a $700M Platform",
+ "topic": "How a 45 percent calculation error destroyed a concrete mega-platform",
+ "duration": 859.3,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "698.75: empty or broken frame showing only a blank grey placeholder",
+   "827.75: human anatomy diagram contradicts the offshore platform engineering narration"
+  ]
+ },
+ "words": 1859,
+ "minutos_de_maquina": 31.6,
+ "video_id": "TMIMV614EP8",
+ "url": "https://youtu.be/TMIMV614EP8",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
