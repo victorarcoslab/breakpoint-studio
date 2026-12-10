@@ -32,6 +32,48 @@
   "#breakpointfiles"
  ],
  "ideias": "Examples of the kind: Tacoma Narrows bridge, the Citicorp Center fix, the Hyatt walkway.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "am_puck",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#D9E7F5",
+   "wall": "#CFE0F2",
+   "floor": "#A9BFD8",
+   "capHi": "#FFC93B",
+   "cap": "#FFC93B",
+   "hair": "#3B2A20",
+   "pants": "#2C3E5C",
+   "pantsShade": "#22314A",
+   "cyan": "#6EC1FF"
+  },
+  "host": {
+   "hair": "cap"
+  },
+  "salas": [
+   "board",
+   "plain"
+  ],
+  "capY": 1380,
+  "acentos": [
+   {
+    "shirt": "#F2792B",
+    "shirtShade": "#D66520"
+   },
+   {
+    "shirt": "#E8C030",
+    "shirtShade": "#C9A626"
+   }
+  ],
+  "musica": {
+   "tipo": "tension",
+   "bpm": [
+    92,
+    100
+   ],
+   "tons": [
+    0,
+    3
+   ]
+  }
+ }
 }
