@@ -1,0 +1,118 @@
+{
+ "title": "Why London's Newest Bridge Was Closed After 2 Days",
+ "topic": "London Millennium Bridge Sway",
+ "voice": "am_michael",
+ "description": "When London opened the Millennium Bridge in June 2000, thousands of walking pedestrians caused the structure to sway wildly. Engineers spent over five million pounds installing dampers to counteract synchronous lateral excitation.",
+ "tags": [
+  "engineering failure",
+  "millennium bridge",
+  "breakpoint files",
+  "structural engineering",
+  "physics failure",
+  "london bridge sway",
+  "engineering explained",
+  "bridge design"
+ ],
+ "speed": 1.05,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "BBC News (London Millennium Bridge Engineering Analysis)",
+  "Encyclopædia Britannica (Millennium Bridge, London)"
+ ],
+ "lines": [
+  {
+   "text": "Well, why close a bridge after two days?",
+   "caps": "WELL, WHY *CLOSE | A *BRIDGE | AFTER *TWO DAYS?",
+   "scene": {
+    "type": "hook",
+    "prop": "bridge",
+    "action": "show",
+    "on": "bridge"
+   }
+  },
+  {
+   "text": "So thousands crossed on opening day,",
+   "caps": "SO *THOUSANDS | *CROSSED ON | *OPENING DAY,",
+   "scene": {
+    "type": "map",
+    "prop": "bridge",
+    "where": "center",
+    "big": "LONDON",
+    "label": "OPENING DAY",
+    "on": "crossed"
+   }
+  },
+  {
+   "text": "which means the deck swayed side to side!",
+   "caps": "WHICH *MEANS | THE *DECK SWAYED | SIDE TO *SIDE!",
+   "scene": {
+    "type": "danger",
+    "prop": "bridge",
+    "crack": true,
+    "label": "SWAYING",
+    "on": "swayed"
+   }
+  },
+  {
+   "text": "Well, people matched their steps to the sway,",
+   "caps": "WELL, *PEOPLE | MATCHED THEIR *STEPS | TO THE *SWAY,",
+   "scene": {
+    "type": "think",
+    "prop": "footprint",
+    "mood": "think",
+    "label": "IN SYNC",
+    "on": "matched"
+   }
+  },
+  {
+   "text": "so every step made the wobble worse.",
+   "caps": "SO EVERY *STEP | *MADE THE | *WOBBLE WORSE.",
+   "scene": {
+    "type": "chart",
+    "prop": "footprint",
+    "values": [
+     2,
+     5,
+     9
+    ],
+    "effect": "up",
+    "big": "2X",
+    "label": "AMPLITUDE",
+    "on": "worse"
+   }
+  },
+  {
+   "text": "But engineers spent five million pounds fixing it!",
+   "caps": "BUT *ENGINEERS | SPENT FIVE *MILLION | POUNDS *FIXING IT!",
+   "scene": {
+    "type": "stack",
+    "prop": "bill",
+    "big": "£5M",
+    "label": "DAMPERS",
+    "on": "million"
+   }
+  },
+  {
+   "text": "So next time a bridge sways, walk out of sync!",
+   "caps": "SO NEXT *TIME | A BRIDGE *SWAYS, | WALK *OUT | OF *SYNC!",
+   "scene": {
+    "type": "outro",
+    "prop": "bridge",
+    "exit": true,
+    "on": "sync"
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 19.348,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
