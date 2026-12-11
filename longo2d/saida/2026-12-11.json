@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-11",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-11T09:52:08+00:00",
+ "title": "When a Skyscraper Melted a Car: The Walkie Talkie Flaw",
+ "topic": "How concave architectural glass creates destructive parabolic solar concentrators",
+ "duration": 839.9,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "577.50: empty or broken frame"
+  ]
+ },
+ "words": 1852,
+ "minutos_de_maquina": 28.1,
+ "video_id": "egCF0ENDTkA",
+ "url": "https://youtu.be/egCF0ENDTkA",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
