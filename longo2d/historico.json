@@ -14,5 +14,13 @@
   "video_id": "egCF0ENDTkA",
   "duration": 839.9,
   "motor": "inside2d"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "The Hidden Software Flaw That Crushed an Arena",
+  "topic": "Computer modeling errors in space truss buckling design",
+  "video_id": "INIZWv3rdeQ",
+  "duration": 807.4,
+  "motor": "inside2d"
  }
 ]

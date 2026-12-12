@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-12T06:44:49+00:00",
+ "title": "The Hidden Software Flaw That Crushed an Arena",
+ "topic": "Computer modeling errors in space truss buckling design",
+ "duration": 807.4,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "191.90: suspension bridge icon contradicts narration about a space frame roof",
+   "232.30: bridge icons and text 'THE CEILING HANGERS' contradict narration about a space frame roof; 'ACTUAL DIP' is incorrectly depicted as a wave",
+   "414.10: text 'PER SQUARE' is incomplete and missing the word 'FOOT'"
+  ]
+ },
+ "words": 1904,
+ "minutos_de_maquina": 45.2,
+ "video_id": "INIZWv3rdeQ",
+ "url": "https://youtu.be/INIZWv3rdeQ",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
