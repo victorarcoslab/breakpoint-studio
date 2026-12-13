@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-13",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-13T05:22:26+00:00",
+ "title": "Why a 0.1-Inch Flaw Collapsed the Silver Bridge",
+ "topic": "The danger of non-redundant fracture-critical bridge members",
+ "duration": 716.6,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "time: 26.85 - graphic '37 VEHICLES GONE' contradicts subtitle 'THE BLUEPRINT TO'",
+   "time: 545.95 - empty content box for 'STEP ONE'",
+   "time: 671.25 - empty content box for 'EYEBAR CHAINS'"
+  ]
+ },
+ "words": 1915,
+ "minutos_de_maquina": 37.6,
+ "video_id": "KhFoyiNTwsY",
+ "url": "https://youtu.be/KhFoyiNTwsY",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
