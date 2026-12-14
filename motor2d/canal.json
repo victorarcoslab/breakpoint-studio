@@ -1,8 +1,9 @@
 {
  "nome": "Breakpoint Files",
  "nicho": "engineering failures and near-misses explained simply",
- "formato": "one real, well-documented engineering failure or near-miss (bridge, building, plane, ship, dam, product): the hidden flaw, the moment it broke, and the lesson engineers learned. Respectful, no gore.",
+ "formato": "ONE small, concrete mistake in something the viewer uses or walks under (a bridge, an elevator, a glass tower, a stadium roof, a plane window), told through a real, well-documented failure or near-miss: open on the strange visible result, then the tiny flaw, then the break second by second, then the fix engineers made. Respectful, no gore.",
  "cenas": [
+  "hook",
   "building",
   "danger",
   "chart",
@@ -75,5 +76,22 @@
     3
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 puts the viewer there with the strange visible result ('You park your car next to a tower, and it melts.'); scene 1 shows the object itself (hook with action 'show', or building).",
+  "titulos": [
+   "The Skyscraper That Melted a Car",
+   "What Happens If a Bridge Starts to Wobble?",
+   "The Day a Lake Drained Like a Bathtub"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "design flaw",
+   "deadly",
+   "disaster caused",
+   "error that"
+  ],
+  "fora": "company business histories, spy and war stories, odd borders"
  }
 }
