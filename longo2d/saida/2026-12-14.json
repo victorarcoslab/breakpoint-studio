@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-14",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-14T04:33:36+00:00",
+ "title": "The Forklift Shortcut That Fractured a 150-Ton Airliner",
+ "topic": "How off-axis maintenance loads induce catastrophic fatigue in structural pylons",
+ "duration": 826.8,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "51.75: blank graphic card placeholder",
+   "155.25: blank graphic card placeholder",
+   "672.75: blank graphic card placeholder",
+   "796.95: truncated on-screen text 'HYDRAULIC PRESSU'"
+  ]
+ },
+ "words": 1890,
+ "minutos_de_maquina": 37.9,
+ "video_id": "LO6WEgfaygI",
+ "url": "https://youtu.be/LO6WEgfaygI",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
