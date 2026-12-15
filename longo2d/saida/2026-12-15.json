@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-15",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-15T10:59:04+00:00",
+ "title": "How a Single Spark Collapsed a 22-Story Tower",
+ "topic": "How progressive collapse vulnerability unzips modular tower blocks",
+ "duration": 788.7,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "561.45: Title text for Part 6 is extremely tiny and mis-scaled compared to other section headers"
+  ]
+ },
+ "words": 1845,
+ "minutos_de_maquina": 46.0,
+ "video_id": "ytnNaMg6wTE",
+ "url": "https://youtu.be/ytnNaMg6wTE",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
