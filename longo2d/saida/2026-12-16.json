@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-16",
+ "canal": "Breakpoint Files",
+ "status": "publicado",
+ "at": "2026-12-16T06:46:13+00:00",
+ "title": "How a Temporary Pipe Destroyed a Chemical Plant",
+ "topic": "The failure of a temporary bypass pipe at Flixborough",
+ "duration": 822.8,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "319.30: empty or broken frame"
+  ]
+ },
+ "words": 1893,
+ "minutos_de_maquina": 34.4,
+ "video_id": "ZeVV2jD3JZQ",
+ "url": "https://youtu.be/ZeVV2jD3JZQ",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
