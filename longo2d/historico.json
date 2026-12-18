@@ -63,5 +63,13 @@
   "duration": 696.0,
   "motor": "inside2d",
   "origem_short": "0Y1pV9dVDyU"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "How a 114mm Alignment Error Destroyed a 2,000-Ton Bridge",
+  "topic": "box girder stability and destructive field-alignment force loads",
+  "video_id": "m7JjZmdxMKU",
+  "duration": 809.7,
+  "motor": "inside2d"
  }
 ]
